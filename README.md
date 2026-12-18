@@ -1,4 +1,4 @@
-# Dsa-assignment-2
+# Dsa-assignment
 
 Data Structures and Applications Assignment
 
