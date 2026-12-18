@@ -71,7 +71,7 @@ Assignment 2 – Data Structures
 28.Sliding window maximum
 
 
-Language Used
-C Programming
-Submitted To
-Dr. M S Abdul Razak
+Language Used:C Programming
+
+Submitted To:Dr. M S Abdul Razak
+
